@@ -3,7 +3,7 @@
   <channel>
     <title>Dr. Saju Mohanan - Cybersecurity & Technology Insights</title>
     <link>https://drsajumohanan.siteracademynorge.no/blog/</link>
-    <description>Educational articles on cybersecurity, application security, cloud security, ethical hacking, IoT and governance by Dr. Saju Mohanan.</description>
+    <description>Cybersecurity and technology insights by Dr. Saju Mohanan, Director of SITER Academy, covering application security, cloud architecture, ethical hacking, IoT and cyber risk governance.</description>
     <language>en</language>
     <managingEditor>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</managingEditor>
     <webMaster>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</webMaster>
@@ -14,7 +14,7 @@
       <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/zero-trust-security-principles/</guid>
       <description><![CDATA[Identity verification, least privilege, segmentation and continuous risk management.]]></description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
-      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan, Director SITER Academy)</author>
     </item>
     <item>
       <title><![CDATA[Securing ASP.NET Core Web Applications: A Developer's Checklist]]></title>
@@ -22,7 +22,7 @@
       <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/secure-aspnet-core-applications/</guid>
       <description><![CDATA[Authentication, authorisation, input validation, antiforgery, secrets, dependencies and secure operations.]]></description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
-      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan, Director SITER Academy)</author>
     </item>
     <item>
       <title><![CDATA[Microsoft Azure Cloud Security Checklist: Identity, Network, Data and Operations]]></title>
@@ -30,7 +30,7 @@
       <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/azure-cloud-security-checklist/</guid>
       <description><![CDATA[A structured review of identity, cloud networks, data protection, monitoring, governance and recovery.]]></description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
-      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan, Director SITER Academy)</author>
     </item>
     <item>
       <title><![CDATA[Ethical Hacking and Penetration Testing: A Responsible Assessment Method]]></title>
@@ -38,7 +38,7 @@
       <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/ethical-hacking-penetration-testing/</guid>
       <description><![CDATA[Authorisation, rules of engagement, safe validation, evidence, reporting and remediation.]]></description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
-      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan, Director SITER Academy)</author>
     </item>
     <item>
       <title><![CDATA[IoT Device Cybersecurity: Securing Smart and Connected Systems]]></title>
@@ -46,7 +46,7 @@
       <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/iot-device-cybersecurity/</guid>
       <description><![CDATA[Device identity, configuration, software updates, data protection and end-of-life planning.]]></description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
-      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan, Director SITER Academy)</author>
     </item>
     <item>
       <title><![CDATA[Cybersecurity Governance for Universities and Small Organisations]]></title>
@@ -54,7 +54,7 @@
       <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/cybersecurity-governance-nist-csf/</guid>
       <description><![CDATA[Use NIST CSF 2.0 to connect leadership, asset awareness, protection, detection, response and recovery.]]></description>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
-      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan, Director SITER Academy)</author>
     </item>
   </channel>
 </rss>
