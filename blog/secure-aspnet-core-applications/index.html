@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Securing ASP.NET Core Web Applications: A Developer's Checklist | Dr. Saju Mohanan</title>
+<meta name="description" content="A practical ASP.NET Core application security checklist covering authentication, authorization, validation, antiforgery, secrets, dependencies, logging and deployment configuration.">
+<meta name="keywords" content="ASP.NET Core security, web application security, OWASP Top 10 2025, authentication, authorization, CSRF, secure coding">
+<meta name="author" content="Dr. Saju Mohanan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#154881">
+<link rel="canonical" href="https://drsajumohanan.siteracademynorge.no/blog/secure-aspnet-core-applications/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/content.css">
+<link rel="alternate" type="application/rss+xml" title="Dr. Saju Mohanan - Cybersecurity & Technology Insights" href="https://drsajumohanan.siteracademynorge.no/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dr. Saju Mohanan | Cybersecurity & Academic Profile">
+<meta property="og:title" content="Securing ASP.NET Core Web Applications: A Developer's Checklist | Dr. Saju Mohanan">
+<meta property="og:description" content="A practical ASP.NET Core application security checklist covering authentication, authorization, validation, antiforgery, secrets, dependencies, logging and deployment configuration.">
+<meta property="og:url" content="https://drsajumohanan.siteracademynorge.no/blog/secure-aspnet-core-applications/">
+<meta property="og:image" content="https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg">
+<meta property="og:image:alt" content="Dr. Saju Mohanan, cybersecurity expert and academic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Securing ASP.NET Core Web Applications: A Developer's Checklist | Dr. Saju Mohanan">
+<meta name="twitter:description" content="A practical ASP.NET Core application security checklist covering authentication, authorization, validation, antiforgery, secrets, dependencies, logging and deployment configuration.">
+<meta name="twitter:image" content="https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://drsajumohanan.siteracademynorge.no/blog/secure-aspnet-core-applications/"},"headline":"Securing ASP.NET Core Web Applications: A Developer's Checklist","description":"A practical ASP.NET Core application security checklist covering authentication, authorization, validation, antiforgery, secrets, dependencies, logging and deployment configuration.","image":["https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg"],"datePublished":"2026-12-19","dateModified":"2026-12-19","author":{"@type":"Person","@id":"https://drsajumohanan.siteracademynorge.no/#person","name":"Dr. Saju Mohanan","url":"https://drsajumohanan.siteracademynorge.no/"},"publisher":{"@type":"Person","name":"Dr. Saju Mohanan","url":"https://drsajumohanan.siteracademynorge.no/"},"articleSection":"Cybersecurity","keywords":"ASP.NET Core security, web application security, OWASP Top 10 2025, authentication, authorization, CSRF, secure coding","inLanguage":"en"}</script>
+</head>
+<body><a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="/" aria-label="Dr. Saju Mohanan home"><span class="brand-mark" aria-hidden="true">SM</span><span>Dr. Saju Mohanan</span></a>
+  <nav class="primary-nav" aria-label="Primary navigation">
+    <a href="/">Home</a>
+    <a href="/cybersecurity/" >Cybersecurity</a>
+    <a href="/blog/" aria-current="page">Insights</a>
+    <a href="/#experience">Experience</a>
+    <a href="/#research">Research</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</div></header><div class="page-shell"><nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Insights</a></li><li><span aria-current="page">ASP.NET Core Security</span></li></ol></nav>
+<header class="page-intro"><p class="eyebrow">Cybersecurity insight</p><h1>Securing ASP.NET Core Web Applications: A Developer's Checklist</h1><p class="lead">Security needs to be designed into the application lifecycle, from requirements and architecture through coding, testing, deployment and maintenance.</p><div class="page-meta"><span>By Dr. Saju Mohanan</span><span>Published 2026-12-19</span><span>Educational technical article</span></div><div class="tag-row"><span class="tag">ASP.NET Core</span><span class="tag">Application security</span><span class="tag">Secure development</span></div></header>
+<div class="content-panel two-col"><main id="main" class="article-body"><p>ASP.NET Core provides security capabilities for authentication, authorisation, data protection and antiforgery protection. Those capabilities still need to be configured correctly for the application. A secure application is not created by enabling a single middleware component; security decisions must be reviewed across the complete development lifecycle.</p>
+<h2 id="threat-model">Start with a threat model</h2>
+<p>Before writing code, identify the data the application stores, who uses it, which actions each role can perform, and which external systems it trusts. Sketch the main request flows, identify trust boundaries and consider what could happen if an account, API key, uploaded file or third-party dependency were compromised.</p>
+<p>Use a risk reference such as the OWASP Top 10:2025 to structure application-security discussions. Its categories include broken access control, security misconfiguration, software supply-chain failures, cryptographic failures, injection, insecure design, authentication failures, software or data integrity failures, security logging and alerting failures, and mishandling of exceptional conditions.</p>
+<h2 id="identity">Authentication and authorisation</h2>
+<p>Authentication confirms who a user is. Authorisation determines which resources and operations that identity may access. Do not assume that a successful sign-in automatically protects every endpoint. Apply explicit policies to sensitive controllers, APIs, pages and object-level operations.</p>
+<ul><li>Use a suitable, maintained identity provider and secure authentication configuration.</li><li>Require multifactor authentication for privileged access where supported by the identity environment.</li><li>Use role- or policy-based authorisation and check access to individual records, not only broad pages.</li><li>Keep administrative permissions separate from routine user permissions.</li><li>Review session lifetime, cookie flags, logout behaviour and account recovery flows.</li></ul>
+<h2 id="input">Validate input and protect browser flows</h2>
+<p>Validate data on the server even when the browser also validates it. Use parameterised database operations or safe object-relational mapping patterns, encode output for its context, and avoid building SQL or shell commands by concatenating untrusted values.</p>
+<p>For browser-based state-changing requests, understand and configure antiforgery protection. ASP.NET Core includes antiforgery mechanisms, but application architecture and middleware placement matter. Review cross-site scripting risks, open redirects, file-upload handling, content security policy and appropriate security headers.</p>
+<h2 id="secrets">Protect secrets and dependencies</h2>
+<p>Do not commit passwords, API keys, signing keys or connection strings containing credentials to source control. Use an appropriate secret store, limit who can retrieve each secret, rotate exposed credentials and prevent secrets from appearing in logs. Keep framework and package dependencies maintained, review advisories and control how build artefacts are produced.</p>
+<p>Supply-chain security matters because an application inherits risk from the libraries, build processes and external services it depends on. Inventory dependencies, remove unused packages and use trusted sources and repeatable build pipelines.</p>
+<h2 id="operations">Secure deployment and operations</h2>
+<ul><li>Enforce HTTPS and review TLS termination and proxy configuration.</li><li>Separate development, test and production environments and restrict production access.</li><li>Return safe error messages to users while keeping protected diagnostic details in logs.</li><li>Log authentication events, privilege changes and security-relevant actions without storing passwords or sensitive tokens.</li><li>Monitor for unusual patterns, establish an incident process and test backups and restoration.</li><li>Run security testing during development and before significant releases.</li></ul>
+<p>Security is a continuous engineering responsibility. Revisit the threat model when new features, integrations, roles or data types are introduced, and make remediation work visible in the development backlog.</p>
+<section aria-labelledby="references"><h2 id="references">References and further reading</h2><ol class="reference-list"><li><a href="https://top10.owasp.org/2025/0x00_2025-Introduction/" target="_blank" rel="noopener noreferrer">OWASP Top 10:2025</a></li><li><a href="https://learn.microsoft.com/en-us/aspnet/core/security/?view=aspnetcore-11.0" target="_blank" rel="noopener noreferrer">Microsoft Learn: ASP.NET Core security topics</a></li><li><a href="https://learn.microsoft.com/en-us/aspnet/core/security/authentication" target="_blank" rel="noopener noreferrer">Microsoft Learn: ASP.NET Core authentication overview</a></li><li><a href="https://learn.microsoft.com/en-us/aspnet/core/security/anti-request-forgery?view=aspnetcore-10.0" target="_blank" rel="noopener noreferrer">Microsoft Learn: Prevent CSRF attacks in ASP.NET Core</a></li><li><a href="https://learn.microsoft.com/en-us/azure/well-architected/security/secure-development-lifecycle" target="_blank" rel="noopener noreferrer">Microsoft Azure Well-Architected Framework: secure development lifecycle</a></li></ol><p class="reference-note">External references are provided for further reading. Product features, service names and framework guidance can change; consult the linked primary documentation before implementing controls.</p></section>
+<section class="author-box" aria-label="About the author">
+  <h2>About Dr. Saju Mohanan</h2>
+  <p>Dr. Saju Mohanan is an academician and technology professional whose CV identifies him as a Cyber Security Expert. His documented roles include Subject Matter Expert in Full Stack Programming, Networking and IT Security at Noroff School of Technology (2023-2026) and IT Lecturer & Assistant Head of Research at the University of Technology and Applied Sciences, Muscat (2013-2022). His listed research includes a 2021 paper on ethical hacking and penetration testing.</p>
+  <div class="author-links">
+    <a href="/">Professional profile</a>
+    <a href="https://www.linkedin.com/in/dr-saju-mohanan-109164173" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://scholar.google.com/citations?user=KnFrInkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+    <a href="https://www.scopus.com/pages/authors/57200313214" target="_blank" rel="noopener noreferrer">Scopus</a>
+  </div>
+</section>
+<div class="callout"><strong>Important:</strong> This article is for education and general information. It is not a substitute for a risk assessment, professional security review or legal advice. Security testing must be limited to systems for which written authorisation has been granted.</div>
+<p><a class="button-link secondary" href="/blog/">← Back to all cybersecurity insights</a> <a class="button-link" href="/cybersecurity/">Explore cybersecurity profile</a></p>
+</main><aside class="toc"><h2>In this article</h2><ol><li><a href="#threat-model">Start with a threat model</a></li><li><a href="#identity">Authentication and authorisation</a></li><li><a href="#input">Validate input and protect browser flows</a></li><li><a href="#secrets">Protect secrets and dependencies</a></li><li><a href="#operations">Secure deployment and operations</a></li></ol><p class="small-print"><a href="/blog/">All cybersecurity insights</a></p></aside></div></div><footer class="site-footer"><div class="footer-inner">
+  <p><strong>Dr. Saju Mohanan</strong> · Cybersecurity Expert · Academic · Technology Professional</p>
+  <div class="footer-links"><a href="/">Home</a><a href="/cybersecurity/">Cybersecurity expertise</a><a href="/blog/">Insights</a><a href="/#contact">Contact</a><a href="/sitemap.xml">XML sitemap</a></div>
+</div></footer></body></html>
