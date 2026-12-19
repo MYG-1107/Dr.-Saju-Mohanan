@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Azure Cloud Security Checklist | Dr. Saju Mohanan</title>
+<meta name="description" content="Use this Microsoft Azure cloud security checklist to review identity, privileged access, network boundaries, secrets, data protection, monitoring, governance and recovery.">
+<meta name="keywords" content="Microsoft Azure security, Azure cloud security checklist, Microsoft Entra ID, Azure RBAC, cloud security, Azure monitoring, cloud governance">
+<meta name="author" content="Dr. Saju Mohanan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#154881">
+<link rel="canonical" href="https://drsajumohanan.siteracademynorge.no/blog/azure-cloud-security-checklist/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/content.css">
+<link rel="alternate" type="application/rss+xml" title="Dr. Saju Mohanan - Cybersecurity & Technology Insights" href="https://drsajumohanan.siteracademynorge.no/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dr. Saju Mohanan | Cybersecurity & Academic Profile">
+<meta property="og:title" content="Azure Cloud Security Checklist | Dr. Saju Mohanan">
+<meta property="og:description" content="Use this Microsoft Azure cloud security checklist to review identity, privileged access, network boundaries, secrets, data protection, monitoring, governance and recovery.">
+<meta property="og:url" content="https://drsajumohanan.siteracademynorge.no/blog/azure-cloud-security-checklist/">
+<meta property="og:image" content="https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg">
+<meta property="og:image:alt" content="Dr. Saju Mohanan, cybersecurity expert and academic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Azure Cloud Security Checklist | Dr. Saju Mohanan">
+<meta name="twitter:description" content="Use this Microsoft Azure cloud security checklist to review identity, privileged access, network boundaries, secrets, data protection, monitoring, governance and recovery.">
+<meta name="twitter:image" content="https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://drsajumohanan.siteracademynorge.no/blog/azure-cloud-security-checklist/"},"headline":"Microsoft Azure Cloud Security Checklist: Identity, Network, Data and Operations","description":"Use this Microsoft Azure cloud security checklist to review identity, privileged access, network boundaries, secrets, data protection, monitoring, governance and recovery.","image":["https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg"],"datePublished":"2026-12-19","dateModified":"2026-12-19","author":{"@type":"Person","@id":"https://drsajumohanan.siteracademynorge.no/#person","name":"Dr. Saju Mohanan","url":"https://drsajumohanan.siteracademynorge.no/"},"publisher":{"@type":"Person","name":"Dr. Saju Mohanan","url":"https://drsajumohanan.siteracademynorge.no/"},"articleSection":"Cybersecurity","keywords":"Microsoft Azure security, Azure cloud security checklist, Microsoft Entra ID, Azure RBAC, cloud security, Azure monitoring, cloud governance","inLanguage":"en"}</script>
+</head>
+<body><a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="/" aria-label="Dr. Saju Mohanan home"><span class="brand-mark" aria-hidden="true">SM</span><span>Dr. Saju Mohanan</span></a>
+  <nav class="primary-nav" aria-label="Primary navigation">
+    <a href="/">Home</a>
+    <a href="/cybersecurity/" >Cybersecurity</a>
+    <a href="/blog/" aria-current="page">Insights</a>
+    <a href="/#experience">Experience</a>
+    <a href="/#research">Research</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</div></header><div class="page-shell"><nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Insights</a></li><li><span aria-current="page">Azure Cloud Security</span></li></ol></nav>
+<header class="page-intro"><p class="eyebrow">Cybersecurity insight</p><h1>Microsoft Azure Cloud Security Checklist: Identity, Network, Data and Operations</h1><p class="lead">A practical set of design and operational questions for teams building or maintaining workloads in Microsoft Azure.</p><div class="page-meta"><span>By Dr. Saju Mohanan</span><span>Published 2026-12-19</span><span>Educational technical article</span></div><div class="tag-row"><span class="tag">Microsoft Azure</span><span class="tag">Cloud security</span><span class="tag">Operations</span></div></header>
+<div class="content-panel two-col"><main id="main" class="article-body"><p>Cloud security is a shared operational responsibility. The cloud platform provides security capabilities, but organisations remain responsible for how identities, applications, data, network paths and operational processes are configured. A good Azure security review should therefore cover both the technical architecture and the people and processes that maintain it.</p>
+<h2 id="identity">1. Identity and privileged access</h2>
+<ul><li>Use a central identity-management approach and define how workforce, guest, application and workload identities are governed.</li><li>Require multifactor authentication for users and apply conditional access appropriate to the organisation's risk.</li><li>Use role-based access control and least privilege. Avoid broad subscription-level roles when narrower resource scopes are sufficient.</li><li>Separate everyday accounts from administrative accounts and limit the number of permanent privileged assignments.</li><li>Review access on a schedule and after role changes or departures.</li></ul>
+<p>Identity is a major security boundary in cloud environments. A well-protected network does not compensate for an over-privileged account or an exposed service credential.</p>
+<h2 id="network">2. Network and workload boundaries</h2>
+<p>Document which services must communicate and why. Segment networks and workloads by sensitivity and function. Restrict inbound and outbound traffic to defined requirements, review public endpoints, and ensure management interfaces are not unnecessarily exposed. Security groups, firewalls, private connectivity and application gateways should be chosen to fit the architecture rather than copied from a generic diagram.</p>
+<p>For each application, identify the paths from users to the application, from the application to data stores, and between internal services. A useful review asks whether each path is authenticated, authorised, encrypted where required, logged and monitored.</p>
+<h2 id="data">3. Data, keys and secrets</h2>
+<ul><li>Classify data and identify the systems and people that can access it.</li><li>Use encryption in transit and at rest according to data sensitivity and platform capabilities.</li><li>Store application secrets in an appropriate secret-management service instead of source code, images or plain configuration files.</li><li>Restrict access to keys and secrets, enable rotation processes and monitor access.</li><li>Define data retention, backup, deletion and recovery requirements before production use.</li></ul>
+<h2 id="detect">4. Monitoring, detection and incident response</h2>
+<p>Enable and centralise relevant platform, identity, application and network logs. Establish retention appropriate to risk and regulatory needs. Define alert ownership, severity levels and escalation paths. An alert without an owner and response procedure is unlikely to reduce risk.</p>
+<p>Prepare runbooks for likely scenarios such as compromised credentials, suspicious privilege escalation, unexpected public exposure, malware indicators and data-integrity concerns. Test how access can be revoked, affected resources isolated and services restored.</p>
+<h2 id="governance">5. Governance, configuration and recovery</h2>
+<p>Set a baseline for subscriptions, resource groups, tagging, region use, policy enforcement, diagnostic settings and deployment processes. Use infrastructure-as-code and peer review where suitable so that configuration is repeatable and changes can be traced. Review security recommendations regularly and assign owners and due dates to remediation actions.</p>
+<p>Backups should be protected from the same identities and failure modes that could affect production. Test restoration rather than assuming that a successful backup job proves recoverability. Document recovery objectives and verify that they are achievable.</p>
+<div class="callout"><strong>Review cadence:</strong> Reassess the checklist after significant architecture changes, new integrations, identity-policy changes, security incidents and planned platform updates—not only during initial deployment.</div>
+<p>Microsoft's Azure Well-Architected Framework organises quality around security, reliability, cost optimisation, operational excellence and performance efficiency. Use its security guidance alongside the organisation's risk framework, and adapt controls to the workload's data, exposure and business impact.</p>
+<section aria-labelledby="references"><h2 id="references">References and further reading</h2><ol class="reference-list"><li><a href="https://learn.microsoft.com/en-us/azure/well-architected/security/" target="_blank" rel="noopener noreferrer">Microsoft Azure Well-Architected Framework: Security</a></li><li><a href="https://learn.microsoft.com/en-us/azure/security/fundamentals/end-to-end" target="_blank" rel="noopener noreferrer">Microsoft: End-to-end security in Azure</a></li><li><a href="https://learn.microsoft.com/en-us/azure/security/fundamentals/identity-management-best-practices" target="_blank" rel="noopener noreferrer">Microsoft: Azure identity management and access control best practices</a></li><li><a href="https://learn.microsoft.com/en-us/azure/security/fundamentals/operational-best-practices" target="_blank" rel="noopener noreferrer">Microsoft: Azure operational security best practices</a></li><li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework 2.0</a></li></ol><p class="reference-note">External references are provided for further reading. Product features, service names and framework guidance can change; consult the linked primary documentation before implementing controls.</p></section>
+<section class="author-box" aria-label="About the author">
+  <h2>About Dr. Saju Mohanan</h2>
+  <p>Dr. Saju Mohanan is an academician and technology professional whose CV identifies him as a Cyber Security Expert. His documented roles include Subject Matter Expert in Full Stack Programming, Networking and IT Security at Noroff School of Technology (2023-2026) and IT Lecturer & Assistant Head of Research at the University of Technology and Applied Sciences, Muscat (2013-2022). His listed research includes a 2021 paper on ethical hacking and penetration testing.</p>
+  <div class="author-links">
+    <a href="/">Professional profile</a>
+    <a href="https://www.linkedin.com/in/dr-saju-mohanan-109164173" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://scholar.google.com/citations?user=KnFrInkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+    <a href="https://www.scopus.com/pages/authors/57200313214" target="_blank" rel="noopener noreferrer">Scopus</a>
+  </div>
+</section>
+<div class="callout"><strong>Important:</strong> This article is for education and general information. It is not a substitute for a risk assessment, professional security review or legal advice. Security testing must be limited to systems for which written authorisation has been granted.</div>
+<p><a class="button-link secondary" href="/blog/">← Back to all cybersecurity insights</a> <a class="button-link" href="/cybersecurity/">Explore cybersecurity profile</a></p>
+</main><aside class="toc"><h2>In this article</h2><ol><li><a href="#identity">Identity and privileged access</a></li><li><a href="#network">Network and workload boundaries</a></li><li><a href="#data">Data, keys and secrets</a></li><li><a href="#detect">Monitoring and response</a></li><li><a href="#governance">Governance and recovery</a></li></ol><p class="small-print"><a href="/blog/">All cybersecurity insights</a></p></aside></div></div><footer class="site-footer"><div class="footer-inner">
+  <p><strong>Dr. Saju Mohanan</strong> · Cybersecurity Expert · Academic · Technology Professional</p>
+  <div class="footer-links"><a href="/">Home</a><a href="/cybersecurity/">Cybersecurity expertise</a><a href="/blog/">Insights</a><a href="/#contact">Contact</a><a href="/sitemap.xml">XML sitemap</a></div>
+</div></footer></body></html>

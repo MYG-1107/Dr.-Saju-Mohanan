@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zero Trust Security Principles | Dr. Saju Mohanan</title>
+<meta name="description" content="Understand Zero Trust security through identity verification, least privilege, device and workload context, network segmentation, monitoring and recovery planning.">
+<meta name="keywords" content="Zero Trust security, identity and access management, least privilege, network segmentation, cybersecurity strategy, NIST CSF 2.0">
+<meta name="author" content="Dr. Saju Mohanan">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#154881">
+<link rel="canonical" href="https://drsajumohanan.siteracademynorge.no/blog/zero-trust-security-principles/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/content.css">
+<link rel="alternate" type="application/rss+xml" title="Dr. Saju Mohanan - Cybersecurity & Technology Insights" href="https://drsajumohanan.siteracademynorge.no/feed.xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dr. Saju Mohanan | Cybersecurity & Academic Profile">
+<meta property="og:title" content="Zero Trust Security Principles | Dr. Saju Mohanan">
+<meta property="og:description" content="Understand Zero Trust security through identity verification, least privilege, device and workload context, network segmentation, monitoring and recovery planning.">
+<meta property="og:url" content="https://drsajumohanan.siteracademynorge.no/blog/zero-trust-security-principles/">
+<meta property="og:image" content="https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg">
+<meta property="og:image:alt" content="Dr. Saju Mohanan, cybersecurity expert and academic">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Zero Trust Security Principles | Dr. Saju Mohanan">
+<meta name="twitter:description" content="Understand Zero Trust security through identity verification, least privilege, device and workload context, network segmentation, monitoring and recovery planning.">
+<meta name="twitter:image" content="https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","mainEntityOfPage":{"@type":"WebPage","@id":"https://drsajumohanan.siteracademynorge.no/blog/zero-trust-security-principles/"},"headline":"Zero Trust Security: Practical Principles for Modern Organisations","description":"Understand Zero Trust security through identity verification, least privilege, device and workload context, network segmentation, monitoring and recovery planning.","image":["https://drsajumohanan.siteracademynorge.no/Dr.Saju%20Mohanan%20Photography.jpg"],"datePublished":"2026-12-19","dateModified":"2026-12-19","author":{"@type":"Person","@id":"https://drsajumohanan.siteracademynorge.no/#person","name":"Dr. Saju Mohanan","url":"https://drsajumohanan.siteracademynorge.no/"},"publisher":{"@type":"Person","name":"Dr. Saju Mohanan","url":"https://drsajumohanan.siteracademynorge.no/"},"articleSection":"Cybersecurity","keywords":"Zero Trust security, identity and access management, least privilege, network segmentation, cybersecurity strategy, NIST CSF 2.0","inLanguage":"en"}</script>
+</head>
+<body><a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="/" aria-label="Dr. Saju Mohanan home"><span class="brand-mark" aria-hidden="true">SM</span><span>Dr. Saju Mohanan</span></a>
+  <nav class="primary-nav" aria-label="Primary navigation">
+    <a href="/">Home</a>
+    <a href="/cybersecurity/" >Cybersecurity</a>
+    <a href="/blog/" aria-current="page">Insights</a>
+    <a href="/#experience">Experience</a>
+    <a href="/#research">Research</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</div></header><div class="page-shell"><nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Insights</a></li><li><span aria-current="page">Zero Trust Security</span></li></ol></nav>
+<header class="page-intro"><p class="eyebrow">Cybersecurity insight</p><h1>Zero Trust Security: Practical Principles for Modern Organisations</h1><p class="lead">A practical introduction to replacing implicit trust with explicit verification, tightly scoped access and continuous security review.</p><div class="page-meta"><span>By Dr. Saju Mohanan</span><span>Published 2026-12-19</span><span>Educational technical article</span></div><div class="tag-row"><span class="tag">Zero Trust</span><span class="tag">Identity</span><span class="tag">Security strategy</span></div></header>
+<div class="content-panel two-col"><main id="main" class="article-body"><p>Zero Trust is a security approach built around a simple rule: access should not be granted simply because a user, device or workload is already inside a network. Each request should be evaluated against identity, permissions, device or workload context, and the sensitivity of the resource. The objective is not to purchase one product and declare the organisation secure. It is to reduce implicit trust and make access decisions more deliberate, limited and observable.</p>
+<h2 id="why">Why traditional trust boundaries are not enough</h2>
+<p>Modern organisations use cloud applications, remote access, third-party services, mobile devices and distributed teams. A network location alone is therefore a weak signal for deciding whether a request should be trusted. An account can be compromised, a device can be misconfigured, and a legitimate application can be exposed through an overly broad permission.</p>
+<p>Zero Trust changes the question from “Is this request inside our network?” to “Is this specific request appropriate for this identity, device, workload and resource right now?” It is a way to design and operate controls, not a promise that breaches become impossible.</p>
+<h2 id="principles">Core Zero Trust principles</h2>
+<h3>Verify explicitly</h3>
+<p>Authenticate identities and evaluate the context of access. Use multifactor authentication where appropriate, centralised identity management and conditional access policies. Machine identities and service-to-service communication need the same disciplined treatment as human accounts.</p>
+<h3>Apply least privilege</h3>
+<p>Give each user, administrator, application and service only the permissions needed for its task. Prefer role-based access, time-limited elevation for privileged work and regular access reviews. Remove dormant accounts and permissions that no longer have a business reason.</p>
+<h3>Assume a breach and limit its impact</h3>
+<p>Design so that one compromised account or device cannot automatically reach every application and data store. Separate environments, segment networks, protect secrets and log sensitive activity. Segmentation should be based on business and data boundaries, not just convenient subnet layouts.</p>
+<h3>Continuously monitor and improve</h3>
+<p>Use identity, endpoint, application and infrastructure telemetry to identify unusual activity. Define who reviews alerts, how incidents are escalated, and how access is revoked. Monitoring without an assigned response process creates noise rather than resilience.</p>
+<h2 id="roadmap">A practical implementation roadmap</h2>
+<ol><li><strong>Map important assets.</strong> Identify critical applications, data, identities, devices, service accounts and external dependencies.</li><li><strong>Classify risk.</strong> Record which systems hold sensitive information, support critical services or have privileged connections.</li><li><strong>Strengthen identity.</strong> Require strong authentication, review privileged access and remove standing permissions that are not needed.</li><li><strong>Segment access paths.</strong> Restrict network flows and application permissions to documented requirements.</li><li><strong>Protect data and workloads.</strong> Apply encryption, secure configuration, secret management, patching and secure development practices.</li><li><strong>Test response and recovery.</strong> Practise account containment, incident escalation, backup restoration and communication.</li></ol>
+<h2 id="measure">Measure and improve</h2>
+<p>Useful measures include the proportion of privileged accounts protected by strong authentication, the age of unreviewed access grants, the number of critical assets with owners, coverage of security logging, patch remediation time and the results of recovery exercises. Choose measures that help leaders make decisions; avoid collecting numbers that are not tied to risk.</p>
+<p>The NIST Cybersecurity Framework 2.0 provides a complementary risk-management structure through Govern, Identify, Protect, Detect, Respond and Recover. Organisations can use those outcomes to plan a Zero Trust programme in stages and connect technical controls to governance and business priorities.</p>
+<blockquote>Zero Trust is an operating model for access decisions and risk reduction—not a product label or a one-time deployment.</blockquote>
+<section aria-labelledby="references"><h2 id="references">References and further reading</h2><ol class="reference-list"><li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework (CSF) 2.0</a></li><li><a href="https://www.nist.gov/cyberframework/faqs" target="_blank" rel="noopener noreferrer">NIST CSF 2.0 frequently asked questions</a></li><li><a href="https://learn.microsoft.com/en-us/azure/security/fundamentals/identity-management-best-practices" target="_blank" rel="noopener noreferrer">Microsoft: Azure identity management and access control best practices</a></li><li><a href="https://learn.microsoft.com/en-us/azure/well-architected/security/" target="_blank" rel="noopener noreferrer">Microsoft Azure Well-Architected Framework: Security</a></li></ol><p class="reference-note">External references are provided for further reading. Product features, service names and framework guidance can change; consult the linked primary documentation before implementing controls.</p></section>
+<section class="author-box" aria-label="About the author">
+  <h2>About Dr. Saju Mohanan</h2>
+  <p>Dr. Saju Mohanan is an academician and technology professional whose CV identifies him as a Cyber Security Expert. His documented roles include Subject Matter Expert in Full Stack Programming, Networking and IT Security at Noroff School of Technology (2023-2026) and IT Lecturer & Assistant Head of Research at the University of Technology and Applied Sciences, Muscat (2013-2022). His listed research includes a 2021 paper on ethical hacking and penetration testing.</p>
+  <div class="author-links">
+    <a href="/">Professional profile</a>
+    <a href="https://www.linkedin.com/in/dr-saju-mohanan-109164173" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a href="https://scholar.google.com/citations?user=KnFrInkAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+    <a href="https://www.scopus.com/pages/authors/57200313214" target="_blank" rel="noopener noreferrer">Scopus</a>
+  </div>
+</section>
+<div class="callout"><strong>Important:</strong> This article is for education and general information. It is not a substitute for a risk assessment, professional security review or legal advice. Security testing must be limited to systems for which written authorisation has been granted.</div>
+<p><a class="button-link secondary" href="/blog/">← Back to all cybersecurity insights</a> <a class="button-link" href="/cybersecurity/">Explore cybersecurity profile</a></p>
+</main><aside class="toc"><h2>In this article</h2><ol><li><a href="#why">Why traditional trust boundaries are not enough</a></li><li><a href="#principles">Core Zero Trust principles</a></li><li><a href="#roadmap">A practical implementation roadmap</a></li><li><a href="#measure">Measure and improve</a></li></ol><p class="small-print"><a href="/blog/">All cybersecurity insights</a></p></aside></div></div><footer class="site-footer"><div class="footer-inner">
+  <p><strong>Dr. Saju Mohanan</strong> · Cybersecurity Expert · Academic · Technology Professional</p>
+  <div class="footer-links"><a href="/">Home</a><a href="/cybersecurity/">Cybersecurity expertise</a><a href="/blog/">Insights</a><a href="/#contact">Contact</a><a href="/sitemap.xml">XML sitemap</a></div>
+</div></footer></body></html>
