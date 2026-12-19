@@ -56,5 +56,37 @@
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
       <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan, Director SITER Academy)</author>
     </item>
+    <item>
+      <title><![CDATA[Cloud Identity & Access Management: Microsoft Entra ID, Keycloak and Zero Trust]]></title>
+      <link>https://drsajumohanan.siteracademynorge.no/blog/cloud-identity-access-management/</link>
+      <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/cloud-identity-access-management/</guid>
+      <description><![CDATA[Identity lifecycle, authentication, authorisation, secure application federation and access reviews.]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+    </item>
+    <item>
+      <title><![CDATA[Cyber Operations & Incident Response: A Practical Lifecycle for Organisations]]></title>
+      <link>https://drsajumohanan.siteracademynorge.no/blog/incident-response-cyber-operations/</link>
+      <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/incident-response-cyber-operations/</guid>
+      <description><![CDATA[Preparation, vulnerability management, detection, containment, response, recovery and lessons learned.]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+    </item>
+    <item>
+      <title><![CDATA[Cybersecurity Governance for Higher Education: GDPR, NIS2 and ISO 27001 Readiness]]></title>
+      <link>https://drsajumohanan.siteracademynorge.no/blog/gdpr-nis2-iso27001-cybersecurity-governance/</link>
+      <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/gdpr-nis2-iso27001-cybersecurity-governance/</guid>
+      <description><![CDATA[A governance-led approach to data protection, regulatory scope, ISMS practices and evidence.]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+    </item>
+    <item>
+      <title><![CDATA[Higher Education Digital Transformation: Cloud Adoption, Platforms and ICT Governance]]></title>
+      <link>https://drsajumohanan.siteracademynorge.no/blog/higher-education-digital-transformation/</link>
+      <guid isPermaLink="true">https://drsajumohanan.siteracademynorge.no/blog/higher-education-digital-transformation/</guid>
+      <description><![CDATA[University cloud adoption, Moodle, digital platforms, suppliers, service resilience and measurable outcomes.]]></description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0530</pubDate>
+      <author>drsaajumohanan@gmail.com (Dr. Saju Mohanan)</author>
+    </item>
   </channel>
 </rss>
