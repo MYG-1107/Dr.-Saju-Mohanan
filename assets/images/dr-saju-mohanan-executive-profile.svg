@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Dr. Saju Mohanan | Director, SITER Academy</title>
+<desc id="desc">Executive profile cover for Dr. Saju Mohanan, Director of SITER Academy, Cybersecurity Specialist and Cloud Architect. Official website drsajumohanan.siteracademynorge.no.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#071c36"/>
+    <stop offset=".52" stop-color="#123e70"/>
+    <stop offset="1" stop-color="#071a31"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#79d5ff"/>
+    <stop offset="1" stop-color="#25a2dc"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="74%" cy="45%" r="56%">
+    <stop offset="0" stop-color="#2789c9" stop-opacity=".36"/>
+    <stop offset="1" stop-color="#2789c9" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+    <path d="M44 0H0V44" fill="none" stroke="#a6d7ff" stroke-opacity=".10" stroke-width="1"/>
+    <circle cx="0" cy="0" r="1.6" fill="#a6d7ff" fill-opacity=".24"/>
+  </pattern>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="20"/>
+  </filter>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#glow)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<circle cx="900" cy="300" r="190" fill="#37a7e0" fill-opacity=".12" filter="url(#soft)"/>
+<g fill="none" stroke="#8fd7ff" stroke-opacity=".3" stroke-width="2">
+  <path d="M760 150L890 218L1010 150L1098 242L1000 355L1110 454"/>
+  <path d="M760 150L730 300L850 400L1000 355"/>
+  <path d="M890 218L850 400L1110 454"/>
+  <path d="M1010 150L1000 355"/>
+</g>
+<g fill="#8fd7ff">
+  <circle cx="760" cy="150" r="6"/><circle cx="890" cy="218" r="7"/>
+  <circle cx="1010" cy="150" r="5"/><circle cx="1098" cy="242" r="6"/>
+  <circle cx="730" cy="300" r="5"/><circle cx="850" cy="400" r="7"/>
+  <circle cx="1000" cy="355" r="6"/><circle cx="1110" cy="454" r="5"/>
+</g>
+<g transform="translate(830 178)">
+  <path d="M105 0L190 31V103C190 167 155 214 105 241C55 214 20 167 20 103V31Z" fill="#0b3157" fill-opacity=".64" stroke="url(#accent)" stroke-width="4"/>
+  <path d="M105 31L160 51V103C160 147 139 180 105 202C71 180 50 147 50 103V51Z" fill="#0a2545" stroke="#7ecfff" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M78 112L98 132L139 86" fill="none" stroke="#b6edff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="105" cy="110" r="82" fill="none" stroke="#5cc3f3" stroke-opacity=".22" stroke-width="2" stroke-dasharray="7 12"/>
+</g>
+<path d="M70 72H158" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+<text x="70" y="128" font-family="Inter,Arial,sans-serif" font-size="23" font-weight="700" fill="#94dcff" letter-spacing="4">EXECUTIVE PROFILE</text>
+<text x="70" y="218" font-family="Inter,Arial,sans-serif" font-size="57" font-weight="800" fill="#ffffff" letter-spacing="-1.3">DR. SAJU MOHANAN</text>
+<text x="72" y="272" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#8edcff">DIRECTOR  |  SITER ACADEMY</text>
+<text x="72" y="337" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700" fill="#ffffff">CYBERSECURITY SPECIALIST</text>
+<text x="72" y="377" font-family="Inter,Arial,sans-serif" font-size="25" font-weight="700" fill="#ffffff">CLOUD ARCHITECT</text>
+<text x="72" y="427" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="500" fill="#c4d7e9">Higher Education Technology Leader</text>
+<g transform="translate(72 470)">
+  <rect width="354" height="50" rx="8" fill="#ffffff" fill-opacity=".10" stroke="#8edcff" stroke-opacity=".55"/>
+  <text x="22" y="33" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#d5f3ff">20+ YEARS  ·  INTERNATIONAL EXPERIENCE</text>
+</g>
+<rect x="0" y="574" width="1200" height="56" fill="#04172d" fill-opacity=".92"/>
+<text x="70" y="610" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="600" fill="#d8edff">drsajumohanan.siteracademynorge.no</text>
+<text x="1125" y="610" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#85a7c4">OFFICIAL WEBSITE</text>
+</svg>
