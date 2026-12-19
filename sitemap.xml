@@ -90,4 +90,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://drsajumohanan.siteracademynorge.no/cv/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://drsajumohanan.siteracademynorge.no/teaching/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://drsajumohanan.siteracademynorge.no/speaking/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
 </urlset>
