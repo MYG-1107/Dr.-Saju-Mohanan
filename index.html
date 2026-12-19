@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/Dr.Saju%20Mohanan%20Photography.jpg" type="image/jpeg">
     <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-WCCT6QK6BE"></script>
 <script>
@@ -215,12 +216,17 @@
             flex-shrink: 0;
         }
 
-        .brand-flag {
-            width: 30px;
-            height: 22px;
-            border-radius: 2px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
-            flex-shrink: 0;
+        .brand-photo {
+            display: block;
+            width: 48px;
+            height: 48px;
+            object-fit: cover;
+            object-position: center 28%;
+            border-radius: 50%;
+            border: 2px solid #d4e0eb;
+            background: #eef3f7;
+            box-shadow: 0 1px 4px rgba(17, 45, 75, 0.14);
+            flex: 0 0 48px;
         }
 
         .brand-text {
@@ -813,14 +819,7 @@
     <header>
         <div class="container header-inner">
             <a href="/" class="brand-logo" title="Dr. Saju Mohanan Home">
-                <!-- SVG Flag of Norway -->
-                <svg class="brand-flag" viewBox="0 0 22 16" aria-label="Flag of Norway">
-                    <rect width="22" height="16" fill="#BA0C2F"/>
-                    <rect x="6" width="4" height="16" fill="#FFFFFF"/>
-                    <rect y="6" width="22" height="4" fill="#FFFFFF"/>
-                    <rect x="7" width="2" height="16" fill="#00205B"/>
-                    <rect y="7" width="22" height="2" fill="#00205B"/>
-                </svg>
+                <img class="brand-photo" src="/Dr.Saju%20Mohanan%20Photography.jpg" alt="Portrait of Dr. Saju Mohanan" width="48" height="48" decoding="async" fetchpriority="high">
                 <span class="brand-text">Dr. Saju Mohanan</span>
             </a>
             
